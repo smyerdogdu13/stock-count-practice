@@ -1,4 +1,16 @@
-# stock-count
+## Read the history
+
+Every line of the count has a commit behind it:
+
+```
+git log --oneline count.txt
+git blame count.txt
+```## Who does what
+
+| Who   | What                                 |
+|-------|--------------------------------------|
+| Selin | owns the count, merges pull requests |
+| Kaan  | counts, reviews pull requests        |# stock-count
 
 The stock count of Selin's warehouse: every product, with its number.
 
